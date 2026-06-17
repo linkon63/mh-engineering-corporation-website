@@ -58,7 +58,7 @@ export default function About() {
             <h1 className={styles.title}>Engineered for Generations</h1>
             <div className={styles.divider}></div>
             <p className={styles.paragraph}>
-              Over the past three decades, MM Engineering Corporation has transformed from a regional structural steel fabrication workshop into a premier global engineering consortium.
+              Over the past three decades, MH Engineering Corporation has transformed from a regional structural steel fabrication workshop into a premier global engineering consortium.
             </p>
             <p className={styles.paragraph}>
               Our growth is anchored in a simple, unwavering philosophy: compile the brightest engineering minds, deploy state-of-the-art simulation software, and execute with ironclad physical safety.
@@ -103,6 +103,33 @@ export default function About() {
                 <p className={styles.valueText}>{val.desc}</p>
               </div>
             ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Leadership Section */}
+      <section className={styles.leaderSection}>
+        <div className="container">
+          <div className={styles.leaderContainer}>
+            <div className={styles.leaderCard}>
+              <div className={styles.leaderContent}>
+                <span className={styles.sectionSubtitle}>LEADERSHIP PROFILE</span>
+                <h2 className={styles.sectionTitle}>Managing Director Statement</h2>
+                <div className={styles.titleDivider}></div>
+                <p className={styles.leaderQuote}>
+                  &ldquo;Engineering is not merely about combining steel and concrete; it is the discipline of creating permanent, secure assets that serve humanity safely, efficiently, and sustainably.&rdquo;
+                </p>
+                <div className={styles.leaderMeta}>
+                  <h3 className={styles.leaderName}>Engr. Md. Mehedi Hasan</h3>
+                  <p className={styles.leaderTitle}>Managing Director, MH Engineering Corporation</p>
+                  <ul className={styles.leaderCredentials}>
+                    <li>MIEB (Member of the Institution of Engineers, Bangladesh)</li>
+                    <li>B.Sc. in Civil Engineering</li>
+                    <li>M.Sc. in Environmental Engineering (Jagannath University - JnU)</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
           </div>
         </div>
       </section>

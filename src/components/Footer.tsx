@@ -14,11 +14,11 @@ export default function Footer() {
           {/* Company Brief */}
           <div className={styles.columnBrief}>
             <Link href="/" className={styles.logo}>
-              <span className={styles.logoHighlight}>MM</span>
+              <span className={styles.logoHighlight}>MH</span>
               <span className={styles.logoText}>Engineering</span>
             </Link>
             <p className={styles.briefText}>
-              Pioneering infrastructure, industrial development, and precision mechanical solutions worldwide. We build the future with structural integrity.
+              Pioneering infrastructure, industrial development, and precision mechanical solutions. We build the future with structural integrity.
             </p>
             <div className={styles.socials}>
               <a href="#" className={styles.socialLink} aria-label="LinkedIn">
@@ -117,7 +117,7 @@ export default function Footer() {
         {/* Divider & Copyright */}
         <div className={styles.bottom}>
           <p className={styles.copyright}>
-            &copy; {currentYear} MM Engineering Corporation. All rights reserved.
+            &copy; {currentYear} MH Engineering Corporation. All rights reserved.
           </p>
           <div className={styles.bottomLinks}>
             <a href="#" className={styles.bottomLink}>

@@ -260,6 +260,100 @@
   line-height: 1.6;
 }
 
+/* 5. Leadership Section */
+.leaderSection {
+  padding: 4rem 0 8rem 0;
+  position: relative;
+}
+
+.leaderContainer {
+  display: flex;
+  justify-content: center;
+}
+
+.leaderCard {
+  width: 100%;
+  max-width: 850px;
+  background-color: hsl(var(--card));
+  border: 1px solid rgba(243, 244, 246, 0.05);
+  border-radius: 12px;
+  padding: 4rem;
+  box-shadow: 0 20px 40px -25px rgba(0, 0, 0, 0.5);
+  position: relative;
+  overflow: hidden;
+}
+
+.leaderCard::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 4px;
+  background-color: hsl(var(--primary));
+}
+
+.leaderContent {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.leaderQuote {
+  font-size: 1.35rem;
+  line-height: 1.8;
+  font-style: italic;
+  color: #ffffff;
+  margin: 2.5rem 0;
+  font-family: var(--font-outfit), sans-serif;
+  max-width: 720px;
+}
+
+.leaderMeta {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.leaderName {
+  font-size: 1.5rem;
+  color: #ffffff;
+  margin-bottom: 0.25rem;
+}
+
+.leaderTitle {
+  color: hsl(var(--primary));
+  font-size: 0.95rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin-bottom: 1.5rem;
+}
+
+.leaderCredentials {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  align-items: center;
+}
+
+.leaderCredentials li {
+  font-size: 0.9rem;
+  color: hsl(var(--muted));
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+}
+
+.leaderCredentials li::before {
+  content: "✓";
+  color: hsl(var(--secondary));
+  font-weight: bold;
+  margin-right: 0.5rem;
+}
+
 /* Tablet & Mobile responsive breaks */
 @media (max-width: 1024px) {
   .valuesGrid {
@@ -294,5 +388,13 @@
   
   .nodeLeft .nodePoint, .nodeRight .nodePoint {
     left: 13px;
+  }
+
+  .leaderCard {
+    padding: 2.5rem 1.5rem;
+  }
+  .leaderQuote {
+    font-size: 1.15rem;
+    margin: 1.75rem 0;
   }
 }

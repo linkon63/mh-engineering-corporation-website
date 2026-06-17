@@ -1,6 +1,6 @@
-# MM Engineering Corporation — Design Style Guideline
+# MH Engineering Corporation — Design Style Guideline
 
-This document defines the visual design system, UI components, and design tokens for the MM Engineering Corporation website. It is built to ensure a high-end, premium, and unified aesthetic across all pages.
+This document defines the visual design system, UI components, and design tokens for the MH Engineering Corporation website. It is built to ensure a high-end, premium, and unified aesthetic across all pages.
 
 ---
 

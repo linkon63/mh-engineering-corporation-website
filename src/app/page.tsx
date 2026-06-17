@@ -1,6 +1,8 @@
 import React from "react";
 import Link from "next/link";
+import Image from "next/image";
 import styles from "./page.module.css";
+import { products } from "@/data/products";
 
 export default function Home() {
   const stats = [
@@ -68,7 +70,7 @@ export default function Home() {
               Shaping the Future of <span className={styles.titleGradient}>Industrial Engineering</span>
             </h1>
             <p className={styles.heroText}>
-              MM Engineering Corporation delivers world-class civil infrastructure, structural design, mechanical engineering, and construction services globally with absolute precision and safety.
+              MH Engineering Corporation delivers world-class civil infrastructure, structural design, mechanical engineering, and construction services globally with precision and safety.
             </p>
             <div className={styles.heroCtas}>
               <Link href="/contact" className={styles.btnPrimary}>
@@ -142,6 +144,48 @@ export default function Home() {
                 <Link href="/about" className={styles.serviceLink}>
                   Learn details &rarr;
                 </Link>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Products Catalog Section */}
+      <section className={styles.productsSection}>
+        <div className="container">
+          <div className={styles.sectionHeader}>
+            <span className={styles.sectionSubtitle}>PRODUCT CATALOG</span>
+            <h2 className={styles.sectionTitle}>Industrial Machinery & Equipment</h2>
+            <div className={styles.titleDivider}></div>
+          </div>
+          <div className={styles.productsGrid}>
+            {products.map((product) => (
+              <div key={product.id} className={styles.productCard}>
+                <div className={styles.productImageContainer}>
+                  <Image
+                    src={product.image}
+                    alt={product.name}
+                    fill
+                    sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
+                    className={styles.productImage}
+                  />
+                  <div className={styles.productCategoryTag}>{product.category}</div>
+                </div>
+                <div className={styles.productContent}>
+                  <h3 className={styles.productName}>{product.name}</h3>
+                  <p className={styles.productDescription}>{product.description}</p>
+                  <div className={styles.productFeaturesHeader}>Key Specifications:</div>
+                  <ul className={styles.productFeaturesList}>
+                    {product.features.map((feature, idx) => (
+                      <li key={idx} className={styles.productFeatureItem}>
+                        {feature}
+                      </li>
+                    ))}
+                  </ul>
+                  <Link href="/contact" className={styles.productCta}>
+                    Request Specification Sheet &rarr;
+                  </Link>
+                </div>
               </div>
             ))}
           </div>

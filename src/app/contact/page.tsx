@@ -165,26 +165,36 @@ export default function Contact() {
             {/* Corporate Info Column */}
             <div className={styles.infoColumn}>
               <div className={styles.infoCard}>
-                <h3 className={styles.infoCardHeading}>Corporate HQ</h3>
+                <h3 className={styles.infoCardHeading}>Corporate Contacts</h3>
                 <div className={styles.infoLines}>
                   <div className={styles.infoLine}>
-                    <span className={styles.infoLabel}>Address:</span>
+                    <span className={styles.infoLabel}>Operating Office:</span>
                     <span className={styles.infoValue}>
-                      500 Industrial Parkway, Suite 100,<br />
-                      Steel City, SC 90210
+                      House: 258, Road: South Pirerbag,<br />
+                      60 Feet, Amtola Bazar, Mirpur-2, Dhaka
                     </span>
                   </div>
                   <div className={styles.infoLine}>
-                    <span className={styles.infoLabel}>Telephone:</span>
-                    <span className={styles.infoValue}>+1 (800) 555-0199</span>
+                    <span className={styles.infoLabel}>Registered Office:</span>
+                    <span className={styles.infoValue}>
+                      House: 213/3, Road: West Agargaon,<br />
+                      Sher-E-Bangla Nagar, Dhaka-1207
+                    </span>
                   </div>
                   <div className={styles.infoLine}>
-                    <span className={styles.infoLabel}>Email:</span>
-                    <span className={styles.infoValue}>inquiries@mm-engineering.corp</span>
+                    <span className={styles.infoLabel}>Hotlines:</span>
+                    <span className={styles.infoValue}>
+                      +8801728031322 (MD / Sales)<br />
+                      +8801810369651 (Operations)<br />
+                      +8801769913768 (General)
+                    </span>
                   </div>
                   <div className={styles.infoLine}>
-                    <span className={styles.infoLabel}>Hours:</span>
-                    <span className={styles.infoValue}>Monday &ndash; Friday, 08:00 &ndash; 17:00 EST</span>
+                    <span className={styles.infoLabel}>Emails:</span>
+                    <span className={styles.infoValue}>
+                      info@mhengineering.com<br />
+                      mhengineering.bdl@gmail.com
+                    </span>
                   </div>
                 </div>
               </div>

@@ -19,18 +19,18 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: "MM Engineering Corporation | Leading Infrastructure & Engineering Solutions",
+  title: "MH Engineering Corporation | Leading Infrastructure & Engineering Solutions",
   description:
-    "MM Engineering Corporation delivers world-class civil infrastructure, structural design, mechanical engineering, and construction services globally with precision and safety.",
+    "MH Engineering Corporation delivers world-class civil infrastructure, structural design, mechanical engineering, and construction services globally with precision and safety.",
   keywords: [
-    "MM Engineering",
+    "MH Engineering",
     "Engineering Corporation",
     "Civil Infrastructure",
     "Structural Design",
     "Mechanical Engineering",
     "Industrial Construction",
   ],
-  authors: [{ name: "MM Engineering Corporation" }],
+  authors: [{ name: "MH Engineering Corporation" }],
 };
 
 export default function RootLayout({

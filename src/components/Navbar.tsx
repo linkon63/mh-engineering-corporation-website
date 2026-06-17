@@ -36,7 +36,7 @@ export default function Navbar() {
     <header className={`${styles.header} ${scrolled ? styles.scrolled : ""}`}>
       <div className={`${styles.container} container`}>
         <Link href="/" className={styles.logo}>
-          <span className={styles.logoHighlight}>MM</span>
+          <span className={styles.logoHighlight}>MH</span>
           <span className={styles.logoText}>Engineering</span>
         </Link>
 
