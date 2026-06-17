@@ -1,0 +1,267 @@
+{
+  "navbar": {
+    "home": "Home",
+    "services": "Solutions",
+    "products": "Products",
+    "about": "About",
+    "aboutUs": "About Us",
+    "ourTeam": "Our Team",
+    "projects": "Projects",
+    "blog": "Blog",
+    "contact": "Contact",
+    "getQuote": "Get a Quote",
+    "searchPlaceholder": "Search products/solutions...",
+    "searchBtn": "Search",
+    "allServices": "All Solutions Overview",
+    "allProducts": "All Products Catalog"
+  },
+  "footer": {
+    "briefText": "Providing world-class biological ETP, industrial WTP, MBR sewage treatment, and water purification media supply. We engineer environmental compliance with structural integrity.",
+    "quickLinks": "Quick Links",
+    "solutions": "Solutions",
+    "newsletter": "Newsletter",
+    "newsletterDesc": "Subscribe to receive updates on compliance audits, water technologies, and our latest projects.",
+    "subscribe": "Subscribe",
+    "copyright": "MH Engineering Corporation. All rights reserved.",
+    "followUs": "Follow Us",
+    "requestCallback": "Request a Call Back",
+    "callbackPlaceholder": "Enter your phone number...",
+    "callbackSubmitBtn": "Submit",
+    "callbackSuccessMsg": "Thank you! We will call you back shortly."
+  },
+  "home": {
+    "heroCtaMain": "Get Free Design Consultation",
+    "heroCtaSec": "Browse Solutions",
+    "whySubtitle": "WHY CHOOSE MH ENGINEERING",
+    "whyTitle": "B2B Water Treatment Engineering Leaders",
+    "whyPoints": [
+      {
+        "title": "DoE Regulatory Guarantee",
+        "desc": "We design and execute ETP/STP systems that strictly achieve Bangladesh Department of Environment parameters (BOD < 30 ppm, COD < 150 ppm)."
+      },
+      {
+        "title": "SCADA & PLC Automation",
+        "desc": "Integrated electrical desks, touchscreens, automatic backwash valves, and inline electromagnetic flow meters minimize operator errors."
+      },
+      {
+        "title": "Turnkey Project Delivery",
+        "desc": "From initial laboratory beaker tests and drafting civil structures to installing heavy pumps, media filling, and operator handovers."
+      },
+      {
+        "title": "24/7 Operations Support",
+        "desc": "Customizable annual Operation & Maintenance (O&M) contracts. Fully managed onsite staffing, polymer supplying, and troubleshooting."
+      }
+    ],
+    "servicesSubtitle": "OUR CORE SOLUTIONS",
+    "servicesTitle": "9 Custom Water Engineering Plants",
+    "servicesCta": "Learn Technical Specs →",
+    "viewAllServices": "View All 9 Solutions",
+    "productsSubtitle": "INDUSTRIAL EQUIPMENT CATALOG",
+    "productsTitle": "High-Performance Machinery & Spares",
+    "productsCta": "View Specifications & Inquiry →",
+    "viewAllProducts": "View Full Products Catalog",
+    "faqSubtitle": "COMMON INQUIRIES",
+    "faqTitle": "Frequently Asked Questions",
+    "logoCarouselTitle": "TRUSTED BY LEADING TEXTILES & CONGRATULATIONS IN BANGLADESH",
+    "ctaTitle": "Fulfill Your Environmental Audits with Certainty",
+    "ctaDesc": "Contact our Managing Director's office to arrange a site feasibility audit and receive a customized ETP, WTP, or STP schematic design.",
+    "ctaBtn": "Connect with Our Technical Team"
+  },
+  "services": {
+    "title": "Engineering Solutions & Plants",
+    "subtitle": "OUR DOMAIN SPECIALTIES",
+    "description": "MH Engineering Corporation designs, builds, and maintains turnkey industrial water purification and environmental treatment systems throughout Bangladesh. Our solutions are certified for compliance, durability, and operating cost efficiency.",
+    "featuresTitle": "Key Technical Features",
+    "viewDetails": "View Technical Specifications →",
+    "consultationTitle": "Need a Customized Engineering Layout?",
+    "consultationText": "Our environmental engineers provide comprehensive laboratory tests, feasibility reports, and custom blueprints for your factory.",
+    "consultationBtn": "Book Free Site Consultation"
+  },
+  "serviceDetail": {
+    "specsTitle": "Technical Specifications & Features",
+    "benefitsTitle": "Operational & Compliance Benefits",
+    "testimonialsTitle": "What Our Clients Say",
+    "formTitle": "Request Technical Design & Quotation",
+    "formSubtitle": "Provide your water analysis or plant capacity requirements to receive a customized schematic blueprint.",
+    "nameLabel": "Full Name",
+    "emailLabel": "Business Email",
+    "phoneLabel": "Phone Number",
+    "companyLabel": "Company / Factory Name",
+    "capacityLabel": "Estimated Plant Capacity (e.g. 50 m3/hr)",
+    "messageLabel": "Describe your project parameters (water source, target parameters, space constraints)",
+    "submitBtn": "Request Technical Design",
+    "successMsg": "Thank you! Our engineering team will review your specifications and contact you within 24 hours.",
+    "notFound": "Solution Not Found",
+    "backBtn": "Back to Solutions"
+  },
+  "products": {
+    "title": "Industrial Product Catalog",
+    "subtitle": "WORLD-CLASS ENGINEERING EQUIPMENT",
+    "desc": "MH Engineering Corporation imports and supplies premium grade industrial equipment, pumps, aeration blowers, membranes, flow meters, and treatment media.",
+    "searchPlaceholder": "Search products by name or specification...",
+    "noResults": "No products found matching your criteria.",
+    "specsLabel": "Specifications:",
+    "detailsBtn": "View Product Specifications &rarr;",
+    "categoriesLabel": "Filter by Category:"
+  },
+  "about": {
+    "subtitle": "OUR STORY",
+    "title": "Engineered for Generations",
+    "p1": "Over the past three decades, MH Engineering Corporation has transformed from a regional structural steel fabrication workshop into a premier global engineering consortium.",
+    "p2": "Our growth is anchored in a simple, unwavering philosophy: compile the brightest engineering minds, deploy state-of-the-art simulation software, and execute with ironclad physical safety.",
+    "mission": "Our Mission",
+    "missionText": "To design, analyze, and build robust industrial infrastructure and mechanical frameworks that empower communities, drive commercial efficiency, and respect environmental sustainability.",
+    "vision": "Our Vision",
+    "visionText": "To be the undisputed global benchmark for structural precision, heavy mechanical integration, and automated infrastructure by executing complex designs that survive for centuries.",
+    "pillarsSubtitle": "CORE PILLARS",
+    "pillarsTitle": "What Governs Our Designs",
+    "values": [
+      {
+        "title": "Structural Precision",
+        "desc": "We utilize advanced structural simulators and finite element analysis to ensure all deliverables surpass stress-load requirements.",
+        "icon": "📐"
+      },
+      {
+        "title": "Eco-Resilience",
+        "desc": "Dedicated to reducing concrete carbon footprints and designing energy-efficient HVAC and electrical systems.",
+        "icon": "🌿"
+      },
+      {
+        "title": "Absolute Safety",
+        "desc": "Our zero-incident target dictates strict compliance with global ISO, OSHA, and regional regulatory safety matrices.",
+        "icon": "🦺"
+      }
+    ],
+    "mdSubtitle": "LEADERSHIP PROFILE",
+    "mdTitle": "Managing Director Statement",
+    "mdQuote": "“Engineering is not merely about combining steel and concrete; it is the discipline of creating permanent, secure assets that serve humanity safely, efficiently, and sustainably.”",
+    "mdName": "Engr. Md. Mehedi Hasan",
+    "mdDesignation": "Managing Director, MH Engineering Corporation",
+    "mdCredentials": [
+      "MIEB (Member of the Institution of Engineers, Bangladesh)",
+      "B.Sc. in Civil Engineering",
+      "M.Sc. in Environmental Engineering (Jagannath University - JnU)"
+    ],
+    "timelineSubtitle": "HISTORICAL TIMELINE",
+    "timelineTitle": "Our Journey Through Time",
+    "milestones": [
+      {
+        "year": "1996",
+        "title": "Corporate Inception",
+        "desc": "Founded as a specialized structural metal fabrication foundry in Metropolis, serving regional builders."
+      },
+      {
+        "year": "2005",
+        "title": "Industrial Systems Expansion",
+        "desc": "Launched our mechanical division, delivering custom automated machinery and production line layouts."
+      },
+      {
+        "year": "2012",
+        "title": "Infrastructure & Geotechnics",
+        "desc": "Established the civil division, securing the municipal contract for the Grand Canal suspension span."
+      },
+      {
+        "year": "2020",
+        "title": "Smart Grids & Sustainability",
+        "desc": "Integrated electrical engineering departments to build carbon-neutral grids and solar-thermal hubs."
+      },
+      {
+        "year": "Present",
+        "title": "Global Operations",
+        "desc": "Partnering with global conglomerates to engineer and deploy mega-scale infrastructure across 15+ countries."
+      }
+    ]
+  },
+  "contact": {
+    "subtitle": "GET IN TOUCH",
+    "title": "Consult With Our Engineers",
+    "desc": "Have an upcoming project requiring complex structural analysis or industrial mechanical installations? Contact our lead coordinators.",
+    "formHeading": "Project Intake Form",
+    "successTitle": "Consultation Initiated",
+    "successText": "Thank you. Your engineering inquiry has been registered. One of our lead technical directors will contact you within 24 business hours.",
+    "resetBtn": "Submit Another Inquiry",
+    "nameLabel": "Full Name",
+    "namePlaceholder": "e.g. John Doe",
+    "emailLabel": "Work Email",
+    "emailPlaceholder": "e.g. jdoe@company.com",
+    "companyLabel": "Organization / Company",
+    "companyPlaceholder": "e.g. Acme Corp",
+    "serviceLabel": "Core Service Required",
+    "servicesOptions": {
+      "civil": "Civil Infrastructure",
+      "structural": "Structural Design & Analysis",
+      "mechanical": "Mechanical & Industrial Systems",
+      "electrical": "Electrical & Grid Power",
+      "other": "Other / Multi-discipline"
+    },
+    "messageLabel": "Project Scope & Description",
+    "messagePlaceholder": "Please outline the structural specifications, estimated timeline, or system needs...",
+    "submitBtn": "Request Technical Consultation",
+    "submitting": "Submitting Request...",
+    "infoHeading": "Corporate Contacts",
+    "opOfficeLabel": "Operating Office:",
+    "opOfficeVal": "House: 258, Road: South Pirerbag,\n60 Feet, Amtola Bazar, Mirpur-2, Dhaka",
+    "regOfficeLabel": "Registered Office:",
+    "regOfficeVal": "House: 213/3, Road: West Agargaon,\nSher-E-Bangla Nagar, Dhaka-1207",
+    "hotlinesLabel": "Hotlines:",
+    "emailsLabel": "Emails:"
+  },
+  "productDetail": {
+    "inquiryTitle": "Submit B2B Product Inquiry",
+    "inquirySubtitle": "Get technical brochures, pump curve diagrams, and wholesale pricing parameters from our sales desk.",
+    "commentsTitle": "Technical Q&A / Customer Discussion",
+    "commentPlaceholder": "Ask a technical question about compatibility or operation...",
+    "postCommentBtn": "Post Question",
+    "notFound": "Product Not Found",
+    "backBtn": "Back to Product Catalog",
+    "specsTitle": "Key Characteristics & Design Features",
+    "contactMD": "Connect Directly with Sales Desk",
+    "mockAuthor1": "Md. Rafiqul Islam (Factory Manager, Knitwear Dyeing)",
+    "mockText1": "Is the Trundean TH-50 blower suitable for continuous 24-hour operation in an active biological ETP?",
+    "mockReply1": "Yes, Trundean rotary lobe blowers are engineered specifically for continuous 24/7 industrial duty. Ensure oil levels are checked weekly.",
+    "mockAuthor2": "Engr. Tanvir Ahmed (WTP Project Coordinator)",
+    "mockText2": "Does the RO Plant include a built-in clean-in-place (CIP) membrane washing circuit?",
+    "mockReply2": "Our 1000 LPH RO plants are equipped with standard manual CIP flush valves. Fully automatic CIP circuits can be added upon custom order."
+  },
+  "projects": {
+    "title": "Engineering Projects Showcase",
+    "subtitle": "OUR TRACK RECORD OF EXCELLENCE",
+    "desc": "Explore our portfolio of completed and ongoing heavy engineering projects across Bangladesh. We deliver durable, compliant civil, mechanical, and water treatment infrastructure.",
+    "all": "All Statuses",
+    "ongoing": "Ongoing Projects",
+    "completed": "Completed Projects",
+    "clientLabel": "Client:",
+    "locLabel": "Location:",
+    "yearLabel": "Year:",
+    "statusLabel": "Project Status:",
+    "viewDetailsBtn": "Project Parameters"
+  },
+  "team": {
+    "title": "Corporate Executive Profiles",
+    "subtitle": "OUR ELITE ENGINEERING LEADERSHIP",
+    "desc": "Our team consists of highly experienced engineers and scientists from premier universities (BUET, DU, JnU, RUET). We combine academic precision with heavy industry operations experience.",
+    "contactBtn": "Send Inquiry",
+    "callDirect": "Call Direct",
+    "credentialsLabel": "Credentials:",
+    "bioLabel": "Professional Background:"
+  },
+  "blog": {
+    "title": "Industrial Water & Engineering Blog",
+    "subtitle": "KNOWLEDGE HARBOR",
+    "desc": "Technical articles, regulatory compliance updates, and guides on ETP, STP, and industrial RO systems in Bangladesh.",
+    "allCategories": "All Categories",
+    "readMore": "Read Full Article &rarr;",
+    "commentsLabel": "Comments",
+    "postedBy": "Posted by",
+    "searchLabel": "Search articles...",
+    "recentPosts": "Recent Articles",
+    "postComment": "Leave a Reply",
+    "submitComment": "Submit Comment",
+    "commentAuthor": "Name",
+    "commentText": "Your Comment / Query",
+    "commentSuccess": "Comment posted successfully!",
+    "relatedPosts": "Related Articles",
+    "noPosts": "No articles found.",
+    "backToBlog": "&larr; Back to Blog Index"
+  }
+}

@@ -1,76 +1,53 @@
-:root {
-  /* Colors - Light Theme Design System */
-  --background: 0 0% 100%;      /* #FFFFFF */
-  --foreground: 220 30% 8%;     /* #0A0D14 (Near Black) */
-  --card: 0 0% 100%;            /* #FFFFFF */
-  --card-hover: 220 15% 97%;    /* #F3F4F7 */
+@import "tailwindcss";
+
+@theme {
+  --color-primary: hsl(215 50% 13%);        /* Deep Navy Blue #101F30 */
+  --color-primary-hover: hsl(215 50% 8%);   /* Darker Navy #0A131F */
+  --color-secondary: hsl(354 100% 66%);     /* Coral Red #FF5061 */
+  --color-secondary-hover: hsl(354 100% 58%);
+  --color-muted: hsl(218 8% 45%);
+  --color-border: hsl(220 13% 91%);
+  --color-card-hover: hsl(220 15% 97%);
+
+  --font-manrope: var(--font-manrope), sans-serif;
   
-  --primary: 180 49% 11%;        /* #0F2C2C (Deep Teal) */
-  --primary-hover: 180 49% 6%;   /* Darker Teal */
-  --secondary: 354 100% 66%;     /* #FF5061 (Coral Red) */
-  --secondary-hover: 354 100% 58%;
-  
-  --border: 220 13% 91%;         /* #E5E7EB */
-  --muted: 218 8% 45%;           /* #6B7280 */
-  --success: 142 76% 36%;        /* Clean green */
-  
-  /* Layout Metrics */
-  --max-width: 80rem;            /* 1280px */
-  --navbar-height: 5.5rem;       /* 88px */
+  --navbar-height: 5.5rem;
 }
 
-/* Base Styles */
-* {
-  box-sizing: border-box;
-  padding: 0;
-  margin: 0;
+/* Base Styles & Custom Variables */
+:root {
+  --navbar-height: 5.5rem;
 }
 
 html {
   scroll-behavior: smooth;
-  height: 100%;
 }
 
 body {
-  min-height: 100%;
-  display: flex;
-  flex-direction: column;
-  color: hsl(var(--foreground));
-  background-color: hsl(var(--background));
+  color: #0A0D14;
+  background-color: #ffffff;
   font-family: var(--font-manrope), sans-serif;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
   overflow-x: hidden;
-  position: relative;
 }
 
 h1, h2, h3, h4, h5, h6 {
   font-family: var(--font-manrope), sans-serif;
-  font-weight: 700;
+  color: #0A0D14;
   letter-spacing: -0.03em;
-  color: hsl(var(--foreground));
 }
 
-a {
+/* Allow headings inside dark containers to inherit color (fixing black text on green bg) */
+.text-white h1, .text-white h2, .text-white h3, .text-white h4, .text-white h5, .text-white h6,
+.bg-primary h1, .bg-primary h2, .bg-primary h3, .bg-primary h4, .bg-primary h5, .bg-primary h6 {
   color: inherit;
-  text-decoration: none;
-  transition: color 0.3s ease;
 }
 
 /* Custom Selection Highlight */
 ::selection {
-  background-color: hsl(var(--primary) / 0.15);
-  color: hsl(var(--primary));
-}
-
-/* Utility Containers */
-.container {
-  width: 100%;
-  max-width: var(--max-width);
-  margin-left: auto;
-  margin-right: auto;
-  padding-left: 2rem;
-  padding-right: 2rem;
+  background-color: rgba(15, 44, 44, 0.15);
+  color: #0F2C2C;
 }
 
 /* Scrollbar styling */
@@ -83,15 +60,43 @@ a {
 }
 
 ::-webkit-scrollbar-thumb {
-  background: hsl(var(--border));
+  background: #E5E7EB;
   border-radius: 4px;
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: hsl(var(--muted) / 0.5);
+  background: rgba(107, 114, 128, 0.5);
 }
 
-/* Micro-animation transitions helper */
-.smooth-transition {
-  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+/* Container override to sync with B2B alignments */
+.container {
+  width: 100%;
+  max-width: 80rem; /* 1280px */
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 1.5rem;
+  padding-right: 1.5rem;
+}
+
+@media (min-width: 768px) {
+  .container {
+    padding-left: 2rem;
+    padding-right: 2rem;
+  }
+}
+
+/* Swiper custom dot styling */
+.hero-swiper-pagination .swiper-pagination-bullet {
+  background: rgba(255, 255, 255, 0.45) !important;
+  width: 10px !important;
+  height: 10px !important;
+  opacity: 1 !important;
+  transition: all 0.3s ease !important;
+  border-radius: 9999px !important;
+}
+
+.hero-swiper-pagination .swiper-pagination-bullet-active {
+  background: #FF5061 !important; /* Coral Red */
+  width: 28px !important;
+  border-radius: 9999px !important;
 }

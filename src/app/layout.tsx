@@ -3,6 +3,8 @@ import { Manrope } from "next/font/google";
 import "./globals.css";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
+import WhatsAppWidget from "@/components/WhatsAppWidget";
+import { LanguageProvider } from "@/context/LanguageContext";
 
 const manrope = Manrope({
   variable: "--font-manrope",
@@ -12,16 +14,19 @@ const manrope = Manrope({
 });
 
 export const metadata: Metadata = {
-  title: "MH Engineering Corporation | Leading Infrastructure & Engineering Solutions",
+  title: "MH Engineering Corporation | Leading Water Treatment & Infrastructure Solutions",
   description:
-    "MH Engineering Corporation delivers world-class civil infrastructure, structural design, mechanical engineering, and construction services globally with precision and safety.",
+    "MH Engineering Corporation is a premier engineering firm in Bangladesh specializing in Industrial ETP, WTP, STP, RO Plants, Demineralization, and custom water solutions.",
   keywords: [
-    "MH Engineering",
-    "Engineering Corporation",
-    "Civil Infrastructure",
-    "Structural Design",
-    "Mechanical Engineering",
-    "Industrial Construction",
+    "MH Engineering Corporation",
+    "ETP Plant Bangladesh",
+    "WTP Plant Dhaka",
+    "STP Plant MBR",
+    "Reverse Osmosis Plant Bangladesh",
+    "Demineralization Plant",
+    "Iron Removal Plant",
+    "Water Softener Dhaka",
+    "Water Treatment Chemical Supplier",
   ],
   authors: [{ name: "MH Engineering Corporation" }],
 };
@@ -33,13 +38,18 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en" className={`${manrope.variable}`}>
-      <body style={{ minHeight: "100vh", display: "flex", flexDirection: "column" }}>
-        <Navbar />
-        <main style={{ flex: 1, paddingTop: "var(--navbar-height)" }}>
-          {children}
-        </main>
-        <Footer />
+      <body className="min-h-screen flex flex-col font-manrope">
+        <LanguageProvider>
+          <Navbar />
+          <main className="flex-1 pt-[136px]">
+            {children}
+          </main>
+          <Footer />
+          <WhatsAppWidget />
+        </LanguageProvider>
       </body>
     </html>
   );
 }
+
+
