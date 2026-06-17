@@ -2,6 +2,7 @@
 
 import React from "react";
 import Link from "next/link";
+import Image from "next/image";
 import styles from "./Footer.module.css";
 
 export default function Footer() {
@@ -14,8 +15,15 @@ export default function Footer() {
           {/* Company Brief */}
           <div className={styles.columnBrief}>
             <Link href="/" className={styles.logo}>
-              <span className={styles.logoHighlight}>MH</span>
-              <span className={styles.logoText}>Engineering</span>
+              <Image
+                src="/images/brand/logo.jpeg"
+                alt="MH Engineering Logo"
+                width={36}
+                height={36}
+                className={styles.logoImage}
+                style={{ borderRadius: "50%" }}
+              />
+              <span className={styles.logoText}>MH Engineering</span>
             </Link>
             <p className={styles.briefText}>
               Pioneering infrastructure, industrial development, and precision mechanical solutions. We build the future with structural integrity.

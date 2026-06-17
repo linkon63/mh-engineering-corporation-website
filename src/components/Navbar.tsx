@@ -2,6 +2,7 @@
 
 import React, { useState, useEffect } from "react";
 import Link from "next/link";
+import Image from "next/image";
 import { usePathname } from "next/navigation";
 import styles from "./Navbar.module.css";
 
@@ -36,8 +37,15 @@ export default function Navbar() {
     <header className={`${styles.header} ${scrolled ? styles.scrolled : ""}`}>
       <div className={`${styles.container} container`}>
         <Link href="/" className={styles.logo}>
-          <span className={styles.logoHighlight}>MH</span>
-          <span className={styles.logoText}>Engineering</span>
+          <Image
+            src="/images/brand/logo.jpeg"
+            alt="MH Engineering Logo"
+            width={36}
+            height={36}
+            className={styles.logoImage}
+            style={{ borderRadius: "50%" }}
+          />
+          <span className={styles.logoText}>MH Engineering</span>
         </Link>
 
         {/* Desktop Navigation */}
