@@ -1,0 +1,112 @@
+:root {
+  /* Colors - Industrial Luxury Palette */
+  --background: 222 47% 7%;      /* #0B0F19 */
+  --foreground: 220 14% 96%;     /* #F3F4F6 */
+  --card: 224 71% 4%;            /* #111827 */
+  --card-hover: 224 71% 8%;
+  
+  --primary: 24 95% 53%;         /* #F97316 (Safety Orange) */
+  --primary-hover: 22 90% 48%;   /* #EA580C */
+  --secondary: 199 89% 60%;      /* #38BDF8 (Steel Blue) */
+  --secondary-hover: 199 89% 50%;
+  
+  --border: 220 13% 18%;         /* rgba(243, 244, 246, 0.1) */
+  --muted: 218 11% 65%;          /* #9CA3AF (Cool Gray) */
+  --success: 142 76% 36%;        /* Clean green */
+  
+  /* Layout Metrics */
+  --max-width: 80rem;            /* 1280px */
+  --navbar-height: 5.5rem;       /* 88px */
+  
+  /* Typography Variables will be injected from next/font */
+}
+
+/* Base Styles */
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  height: 100%;
+}
+
+body {
+  min-height: 100%;
+  display: flex;
+  flex-direction: column;
+  color: hsl(var(--foreground));
+  background-color: hsl(var(--background));
+  font-family: var(--font-inter), -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+  position: relative;
+}
+
+/* Subtle background accent glow */
+body::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 25%;
+  width: 50%;
+  height: 600px;
+  background: radial-gradient(circle, rgba(249, 115, 22, 0.08) 0%, rgba(56, 189, 248, 0.03) 50%, rgba(11, 15, 25, 0) 100%);
+  pointer-events: none;
+  z-index: 0;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-outfit), sans-serif;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: #ffffff;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+/* Custom Selection Highlight */
+::selection {
+  background-color: hsl(var(--primary) / 0.3);
+  color: #ffffff;
+}
+
+/* Utility Containers */
+.container {
+  width: 100%;
+  max-width: var(--max-width);
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 2rem;
+  padding-right: 2rem;
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: hsl(var(--background));
+}
+
+::-webkit-scrollbar-thumb {
+  background: hsl(var(--border));
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: hsl(var(--muted) / 0.5);
+}
+
+/* Micro-animation transitions helper */
+.smooth-transition {
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
