@@ -138,12 +138,12 @@ export default function Home() {
           <div className={styles.servicesGrid}>
             {services.map((svc, i) => (
               <div key={i} className={styles.serviceCard}>
-                <div className={styles.serviceIcon}>{svc.icon}</div>
+                <div className={styles.serviceCardHeader}>
+                  <div className={styles.serviceIcon}>{svc.icon}</div>
+                  <span className={styles.serviceArrow}>↗</span>
+                </div>
                 <h3 className={styles.serviceTitle}>{svc.title}</h3>
                 <p className={styles.serviceText}>{svc.description}</p>
-                <Link href="/about" className={styles.serviceLink}>
-                  Learn details &rarr;
-                </Link>
               </div>
             ))}
           </div>

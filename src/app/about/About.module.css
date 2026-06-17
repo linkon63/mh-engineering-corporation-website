@@ -1,12 +1,13 @@
-/* About Us Stylesheet */
+/* About Us Stylesheet - Light Theme Redesign */
 
 .aboutPage {
   padding-bottom: 6rem;
+  background-color: #ffffff;
 }
 
 /* 1. Intro Section */
 .introSection {
-  padding: 6rem 0 4rem 0;
+  padding: 8rem 0 4rem 0;
   text-align: center;
 }
 
@@ -19,7 +20,7 @@
 
 .subTitle {
   color: hsl(var(--primary));
-  font-size: 0.9rem;
+  font-size: 0.95rem;
   font-weight: 700;
   letter-spacing: 0.15em;
   margin-bottom: 1rem;
@@ -29,6 +30,8 @@
   font-size: 3.5rem;
   font-weight: 800;
   margin-bottom: 1.5rem;
+  color: hsl(var(--foreground));
+  letter-spacing: -0.03em;
 }
 
 .divider {
@@ -46,10 +49,12 @@
   margin-bottom: 1.5rem;
 }
 
-/* 2. Vision Section */
+/* 2. Vision Section - Alternate light background */
 .visionSection {
-  padding: 4rem 0;
-  background-color: rgba(17, 24, 39, 0.3);
+  padding: 6rem 0;
+  background-color: #F4F4F9;
+  border-top: 1px solid hsl(var(--border));
+  border-bottom: 1px solid hsl(var(--border));
 }
 
 .visionGrid {
@@ -59,12 +64,12 @@
 }
 
 .visionBox {
-  background-color: hsl(var(--card));
-  border: 1px solid rgba(243, 244, 246, 0.05);
+  background-color: hsl(var(--primary)); /* Dark Teal boxes matching mockup */
+  border: 1px solid rgba(255, 255, 255, 0.05);
   padding: 3.5rem 3rem;
-  border-radius: 12px;
+  border-radius: 16px;
   position: relative;
-  transition: border-color 0.3s ease;
+  transition: all 0.3s ease;
 }
 
 .visionBox::before {
@@ -74,21 +79,23 @@
   left: 0;
   bottom: 0;
   width: 4px;
-  background-color: hsl(var(--primary));
+  background-color: hsl(var(--secondary)); /* Coral Red accent bar */
   border-radius: 4px 0 0 4px;
 }
 
 .visionBox:hover {
-  border-color: rgba(249, 115, 22, 0.2);
+  transform: translateY(-2px);
+  box-shadow: 0 15px 30px rgba(15, 44, 44, 0.2);
 }
 
 .boxTitle {
   font-size: 1.8rem;
   margin-bottom: 1.25rem;
+  color: #ffffff;
 }
 
 .boxText {
-  color: hsl(var(--muted));
+  color: rgba(255, 255, 255, 0.7);
   font-size: 1.05rem;
   line-height: 1.7;
 }
@@ -116,8 +123,8 @@
 }
 
 .sectionTitle {
-  font-size: 2.5rem;
-  font-weight: 700;
+  font-size: 2.75rem;
+  font-weight: 800;
   margin-bottom: 1.25rem;
 }
 
@@ -135,18 +142,18 @@
 }
 
 .valueCard {
-  background-color: hsl(var(--card));
-  border: 1px solid rgba(243, 244, 246, 0.05);
+  background-color: #ffffff;
+  border: 1px solid hsl(var(--border));
   padding: 3rem 2.5rem;
-  border-radius: 8px;
+  border-radius: 12px;
   transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
   text-align: center;
 }
 
 .valueCard:hover {
   transform: translateY(-5px);
-  border-color: rgba(56, 189, 248, 0.2);
-  box-shadow: 0 15px 30px -10px rgba(56, 189, 248, 0.1);
+  border-color: hsl(var(--primary) / 0.15);
+  box-shadow: 0 15px 30px -10px rgba(0, 0, 0, 0.05);
 }
 
 .valueIcon {
@@ -157,6 +164,7 @@
 .valueTitle {
   font-size: 1.35rem;
   margin-bottom: 1rem;
+  color: hsl(var(--foreground));
 }
 
 .valueText {
@@ -165,11 +173,109 @@
   line-height: 1.6;
 }
 
-/* 4. Timeline Section */
-.timelineSection {
+/* 4. Leadership Section - White Card, Dark Text, Coral Details */
+.leaderSection {
   padding: 4rem 0 8rem 0;
   position: relative;
+  background-color: #F4F4F9;
+  border-top: 1px solid hsl(var(--border));
+  border-bottom: 1px solid hsl(var(--border));
+}
+
+.leaderContainer {
+  display: flex;
+  justify-content: center;
+}
+
+.leaderCard {
+  width: 100%;
+  max-width: 850px;
+  background-color: #ffffff;
+  border: 1px solid hsl(var(--border));
+  border-radius: 16px;
+  padding: 4rem;
+  box-shadow: 0 20px 40px -25px rgba(0, 0, 0, 0.05);
+  position: relative;
   overflow: hidden;
+}
+
+.leaderCard::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 4px;
+  background-color: hsl(var(--primary)); /* Deep Teal border top */
+}
+
+.leaderContent {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.leaderQuote {
+  font-size: 1.35rem;
+  line-height: 1.8;
+  font-style: italic;
+  color: hsl(var(--foreground));
+  margin: 2.5rem 0;
+  font-family: var(--font-manrope), sans-serif;
+  max-width: 720px;
+}
+
+.leaderMeta {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.leaderName {
+  font-size: 1.5rem;
+  color: hsl(var(--foreground));
+  margin-bottom: 0.25rem;
+}
+
+.leaderTitle {
+  color: hsl(var(--primary));
+  font-size: 0.95rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin-bottom: 1.5rem;
+}
+
+.leaderCredentials {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  align-items: center;
+}
+
+.leaderCredentials li {
+  font-size: 0.9rem;
+  color: hsl(var(--muted));
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+}
+
+.leaderCredentials li::before {
+  content: "✓";
+  color: hsl(var(--secondary)); /* Coral check indicator */
+  font-weight: bold;
+  margin-right: 0.5rem;
+}
+
+/* 5. Timeline Section */
+.timelineSection {
+  padding: 8rem 0;
+  position: relative;
+  overflow: hidden;
+  background-color: #ffffff;
 }
 
 .timeline {
@@ -185,7 +291,7 @@
   top: 0;
   bottom: 0;
   width: 2px;
-  background: linear-gradient(180deg, rgba(249, 115, 22, 0.1) 0%, hsl(var(--primary)) 20%, hsl(var(--primary)) 80%, rgba(249, 115, 22, 0.1) 100%);
+  background: linear-gradient(180deg, rgba(15, 44, 44, 0.05) 0%, hsl(var(--primary)) 20%, hsl(var(--primary)) 80%, rgba(15, 44, 44, 0.05) 100%);
   transform: translateX(-50%);
 }
 
@@ -214,7 +320,7 @@
   width: 14px;
   height: 14px;
   border-radius: 50%;
-  background-color: hsl(var(--background));
+  background-color: #ffffff;
   border: 3px solid hsl(var(--primary));
   z-index: 10;
 }
@@ -228,130 +334,38 @@
 }
 
 .nodeCard {
-  background-color: hsl(var(--card));
-  border: 1px solid rgba(243, 244, 246, 0.05);
+  background-color: #ffffff;
+  border: 1px solid hsl(var(--border));
   padding: 2rem;
-  border-radius: 8px;
+  border-radius: 12px;
   width: 100%;
-  transition: border-color 0.3s ease;
+  transition: all 0.3s ease;
 }
 
 .nodeCard:hover {
-  border-color: hsl(var(--primary) / 0.3);
+  border-color: hsl(var(--primary) / 0.15);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.03);
 }
 
 .nodeYear {
   display: block;
-  font-family: var(--font-outfit), sans-serif;
+  font-family: var(--font-manrope), sans-serif;
   font-size: 1.5rem;
   font-weight: 800;
-  color: hsl(var(--primary));
+  color: hsl(var(--secondary)); /* Coral Red milestones */
   margin-bottom: 0.5rem;
 }
 
 .nodeTitle {
   font-size: 1.25rem;
   margin-bottom: 0.75rem;
+  color: hsl(var(--foreground));
 }
 
 .nodeText {
   color: hsl(var(--muted));
   font-size: 0.95rem;
   line-height: 1.6;
-}
-
-/* 5. Leadership Section */
-.leaderSection {
-  padding: 4rem 0 8rem 0;
-  position: relative;
-}
-
-.leaderContainer {
-  display: flex;
-  justify-content: center;
-}
-
-.leaderCard {
-  width: 100%;
-  max-width: 850px;
-  background-color: hsl(var(--card));
-  border: 1px solid rgba(243, 244, 246, 0.05);
-  border-radius: 12px;
-  padding: 4rem;
-  box-shadow: 0 20px 40px -25px rgba(0, 0, 0, 0.5);
-  position: relative;
-  overflow: hidden;
-}
-
-.leaderCard::before {
-  content: "";
-  position: absolute;
-  top: 0;
-  left: 0;
-  width: 100%;
-  height: 4px;
-  background-color: hsl(var(--primary));
-}
-
-.leaderContent {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  text-align: center;
-}
-
-.leaderQuote {
-  font-size: 1.35rem;
-  line-height: 1.8;
-  font-style: italic;
-  color: #ffffff;
-  margin: 2.5rem 0;
-  font-family: var(--font-outfit), sans-serif;
-  max-width: 720px;
-}
-
-.leaderMeta {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-}
-
-.leaderName {
-  font-size: 1.5rem;
-  color: #ffffff;
-  margin-bottom: 0.25rem;
-}
-
-.leaderTitle {
-  color: hsl(var(--primary));
-  font-size: 0.95rem;
-  font-weight: 600;
-  text-transform: uppercase;
-  letter-spacing: 0.05em;
-  margin-bottom: 1.5rem;
-}
-
-.leaderCredentials {
-  list-style: none;
-  display: flex;
-  flex-direction: column;
-  gap: 0.5rem;
-  align-items: center;
-}
-
-.leaderCredentials li {
-  font-size: 0.9rem;
-  color: hsl(var(--muted));
-  position: relative;
-  display: inline-flex;
-  align-items: center;
-}
-
-.leaderCredentials li::before {
-  content: "✓";
-  color: hsl(var(--secondary));
-  font-weight: bold;
-  margin-right: 0.5rem;
 }
 
 /* Tablet & Mobile responsive breaks */
@@ -371,6 +385,15 @@
     gap: 2rem;
   }
   
+  .leaderCard {
+    padding: 2.5rem 1.5rem;
+  }
+  
+  .leaderQuote {
+    font-size: 1.15rem;
+    margin: 1.75rem 0;
+  }
+  
   /* Timeline turns into one-sided line on mobile */
   .timelineLine {
     left: 20px;
@@ -388,13 +411,5 @@
   
   .nodeLeft .nodePoint, .nodeRight .nodePoint {
     left: 13px;
-  }
-
-  .leaderCard {
-    padding: 2.5rem 1.5rem;
-  }
-  .leaderQuote {
-    font-size: 1.15rem;
-    margin: 1.75rem 0;
   }
 }
