@@ -1,13 +1,13 @@
 @import "tailwindcss";
 
 @theme {
-  --color-primary: hsl(215 50% 13%);        /* Deep Navy Blue #101F30 */
-  --color-primary-hover: hsl(215 50% 8%);   /* Darker Navy #0A131F */
-  --color-secondary: hsl(354 100% 66%);     /* Coral Red #FF5061 */
-  --color-secondary-hover: hsl(354 100% 58%);
-  --color-muted: hsl(218 8% 45%);
-  --color-border: hsl(220 13% 91%);
-  --color-card-hover: hsl(220 15% 97%);
+  --color-primary: hsl(194 100% 12.35%);        /* Cerulean #00303F */
+  --color-primary-hover: hsl(194 100% 8%);      /* Darker Cerulean #00202A */
+  --color-secondary: hsl(45 77% 48.82%);        /* Honey Gold #DCAE1D */
+  --color-secondary-hover: hsl(45 77% 42%);     /* Darker Honey #BC9214 */
+  --color-muted: hsl(168 17% 54.71%);           /* Mist #7A9D96 */
+  --color-border: hsl(159 32% 84.31%);          /* Morning Sky #CAE4DB */
+  --color-card-hover: hsl(159 32% 95%);
 
   --font-manrope: var(--font-manrope), sans-serif;
   
@@ -96,7 +96,7 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 .hero-swiper-pagination .swiper-pagination-bullet-active {
-  background: #FF5061 !important; /* Coral Red */
+  background: #DCAE1D !important; /* Honey Gold */
   width: 28px !important;
   border-radius: 9999px !important;
 }

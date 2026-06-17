@@ -6,11 +6,10 @@ import Image from "next/image";
 import { products } from "@/data/products";
 import { services } from "@/data/services";
 import { Swiper, SwiperSlide } from "swiper/react";
-import { Autoplay, Navigation, Pagination } from "swiper/modules";
+import { Autoplay, Pagination } from "swiper/modules";
 
 // Import Swiper styles
 import "swiper/css";
-import "swiper/css/navigation";
 import "swiper/css/pagination";
 
 // Hero Slider Data
@@ -326,7 +325,7 @@ export default function Home() {
           border-radius: 9999px !important;
         }
         .hero-swiper-pagination .swiper-pagination-bullet-active {
-          background: #FF5061 !important;
+          background: #DCAE1D !important;
           width: 24px !important;
           border-radius: 9999px !important;
         }
@@ -335,10 +334,9 @@ export default function Home() {
       {/* Hero Swiper Slider Section */}
       <section className="relative h-[580px] md:h-[640px] w-full overflow-hidden bg-primary">
         <Swiper
-          modules={[Autoplay, Navigation, Pagination]}
+          modules={[Autoplay, Pagination]}
           autoplay={{ delay: 7000, disableOnInteraction: false }}
           pagination={{ clickable: true, el: ".hero-swiper-pagination" }}
-          navigation={{ nextEl: ".hero-swiper-next", prevEl: ".hero-swiper-prev" }}
           loop={true}
           className="h-full w-full"
         >
@@ -410,15 +408,9 @@ export default function Home() {
           ))}
         </Swiper>
 
-        {/* Custom Navigation controls */}
+        {/* Custom Pagination controls (Dots Only) */}
         <div className="absolute bottom-8 left-1/2 -translate-x-1/2 flex items-center gap-6 z-30">
-          <button className="hero-swiper-prev text-white/50 hover:text-white cursor-pointer transition-all text-xl font-bold bg-white/5 hover:bg-white/15 w-9 h-9 rounded-full flex items-center justify-center">
-            ‹
-          </button>
           <div className="hero-swiper-pagination flex gap-2"></div>
-          <button className="hero-swiper-next text-white/50 hover:text-white cursor-pointer transition-all text-xl font-bold bg-white/5 hover:bg-white/15 w-9 h-9 rounded-full flex items-center justify-center">
-            ›
-          </button>
         </div>
       </section>
 
@@ -514,26 +506,56 @@ export default function Home() {
             <div className="w-12 h-[3px] bg-secondary mt-4 rounded"></div>
           </div>
 
-          {/* Grid Layout (5 Columns on Large screens, 1-2 on mobile) */}
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-6">
-            {t.whyPoints.map((point, idx) => (
-              <div
-                key={idx}
-                className="p-6 rounded-2xl border border-gray-200 bg-white hover:-translate-y-1 hover:border-primary/20 hover:shadow-xl hover:shadow-primary/5 transition-all duration-300 flex flex-col justify-between"
-              >
-                <div>
-                  <div className="text-4xl mb-4">{point.icon}</div>
-                  <h3 className="text-base font-bold text-primary mb-2.5 leading-snug">{point.title}</h3>
-                  <p className="text-xs text-gray-500 leading-relaxed">{point.desc}</p>
-                </div>
-                <button
-                  onClick={() => setActiveWhyModal(idx)}
-                  className="mt-5 w-full py-2.5 bg-slate-50 border border-gray-200 hover:bg-primary hover:text-white text-gray-700 text-xs font-bold rounded-xl transition-all cursor-pointer text-center"
-                >
-                  View Details
-                </button>
+          {/* Split Layout: Image card left side, details grid right side */}
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-stretch">
+            
+            {/* Left Column: Visual engineering plant card */}
+            <div className="lg:col-span-5 relative min-h-[380px] rounded-3xl overflow-hidden shadow-xl border border-gray-100 flex flex-col justify-end p-8">
+              <Image
+                src="https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?auto=format&fit=crop&q=80&w=800"
+                alt="ISO Certified Water Engineering Site Work"
+                fill
+                sizes="(max-width: 1024px) 100vw, 400px"
+                className="object-cover"
+              />
+              <div className="absolute inset-0 bg-gradient-to-t from-[#00303F] via-[#00303F]/60 to-transparent z-10" />
+              <div className="relative z-20 text-white">
+                <span className="bg-[#DCAE1D] text-primary text-[10px] font-extrabold px-3.5 py-1.5 rounded-lg uppercase tracking-wider mb-4 inline-block">
+                  ISO 9001:2015 CERTIFIED
+                </span>
+                <h3 className="text-xl font-black mb-2 text-white leading-tight">
+                  Water Engineering & Environmental Excellence
+                </h3>
+                <p className="text-xs text-white/80 leading-relaxed">
+                  Every treatment plant design is custom simulated, optimized, and built to withstand decades of high-efficiency industrial process loops.
+                </p>
               </div>
-            ))}
+            </div>
+
+            {/* Right Column: Why Choose Us Grid */}
+            <div className="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-6">
+              {t.whyPoints.map((point, idx) => (
+                <div
+                  key={idx}
+                  className={`p-6 rounded-2xl border border-gray-200 bg-white hover:-translate-y-1 hover:border-primary/20 hover:shadow-xl hover:shadow-primary/5 transition-all duration-300 flex flex-col justify-between ${
+                    idx === 4 ? "sm:col-span-2" : ""
+                  }`}
+                >
+                  <div>
+                    <div className="text-4xl mb-4">{point.icon}</div>
+                    <h3 className="text-base font-bold text-primary mb-2.5 leading-snug">{point.title}</h3>
+                    <p className="text-xs text-gray-500 leading-relaxed">{point.desc}</p>
+                  </div>
+                  <button
+                    onClick={() => setActiveWhyModal(idx)}
+                    className="mt-5 w-full py-2.5 bg-slate-50 border border-gray-200 hover:bg-primary hover:text-white text-gray-700 text-xs font-bold rounded-xl transition-all cursor-pointer text-center"
+                  >
+                    View Details
+                  </button>
+                </div>
+              ))}
+            </div>
+
           </div>
         </div>
       </section>
@@ -555,10 +577,17 @@ export default function Home() {
               <Link
                 href={`/services/${svc.id}`}
                 key={svc.id}
-                className="bg-white/5 border border-white/10 p-8 rounded-2xl flex flex-col hover:-translate-y-1.5 hover:bg-white/10 hover:border-white/20 hover:shadow-2xl hover:shadow-black/20 transition-all duration-300"
+                className="bg-white/5 border border-white/10 rounded-2xl overflow-hidden flex flex-col hover:-translate-y-1.5 hover:bg-white/10 hover:border-white/20 hover:shadow-2xl hover:shadow-black/20 transition-all duration-300 group"
               >
-                <div className="flex justify-between items-center mb-6">
-                  <div className="text-3xl">
+                <div className="relative h-[180px] w-full bg-slate-950/45">
+                  <Image
+                    src={svc.image}
+                    alt={svc.name}
+                    fill
+                    sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
+                    className="object-cover opacity-75 group-hover:scale-105 transition-transform duration-500"
+                  />
+                  <div className="absolute top-4 left-4 w-10 h-10 bg-primary/95 rounded-xl flex items-center justify-center text-xl border border-white/15 shadow-md">
                     {svc.id === "wtp" && "💧"}
                     {svc.id === "etp" && "🌿"}
                     {svc.id === "stp" && "🏢"}
@@ -566,13 +595,14 @@ export default function Home() {
                     {svc.id === "dm" && "🧪"}
                     {svc.id === "irp" && "⚙️"}
                   </div>
-                  <span className="text-xl text-white/30 hover:text-white transition-all">↗</span>
                 </div>
-                <h3 className="text-lg font-bold text-white mb-3 leading-snug">{svc.name}</h3>
-                <p className="text-sm text-white/70 leading-relaxed mb-6 flex-grow">{svc.shortDesc}</p>
-                <span className="text-[13px] font-bold text-secondary hover:underline mt-auto">
-                  {t.servicesCta}
-                </span>
+                <div className="p-6 md:p-8 flex flex-col flex-grow">
+                  <h3 className="text-base font-bold text-white mb-2.5 leading-snug">{svc.name}</h3>
+                  <p className="text-xs text-white/70 leading-relaxed mb-6 flex-grow">{svc.shortDesc}</p>
+                  <span className="text-xs font-bold text-secondary group-hover:underline mt-auto flex items-center gap-1">
+                    {t.servicesCta} ↗
+                  </span>
+                </div>
               </Link>
             ))}
           </div>
@@ -739,6 +769,15 @@ export default function Home() {
       <section className="py-24 bg-white">
         <div className="container mx-auto px-4 md:px-8 flex justify-center">
           <div className="w-full max-w-[960px] bg-primary p-12 md:p-18 rounded-3xl text-center text-white flex flex-col items-center shadow-xl shadow-primary/10 relative overflow-hidden">
+            <div className="absolute inset-0 z-0 opacity-15">
+              <Image
+                src="https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&q=80&w=800"
+                alt="CTA background image"
+                fill
+                sizes="(max-width: 960px) 100vw, 960px"
+                className="object-cover"
+              />
+            </div>
             <h2 className="text-3xl font-extrabold text-white mb-4 leading-tight max-w-[700px] z-10">
               {t.ctaTitle}
             </h2>

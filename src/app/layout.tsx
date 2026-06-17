@@ -3,7 +3,7 @@ import { Manrope } from "next/font/google";
 import "./globals.css";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
-import WhatsAppWidget from "@/components/WhatsAppWidget";
+import ScrollToTop from "@/components/ScrollToTop";
 import { LanguageProvider } from "@/context/LanguageContext";
 
 const manrope = Manrope({
@@ -45,7 +45,7 @@ export default function RootLayout({
             {children}
           </main>
           <Footer />
-          <WhatsAppWidget />
+          <ScrollToTop />
         </LanguageProvider>
       </body>
     </html>
